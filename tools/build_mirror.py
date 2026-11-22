@@ -395,7 +395,8 @@ def build():
         rev = latest_site(p)
         if rev:
             publish_latest_site(p, rev)
-            links.append(f'<a href="{p["site"]}/{rev}/">Derivation, paper and Lean ({rev})</a>')
+            links.append(f'<a href="{p["site"]}/">Derivation, paper and Lean</a>')
+            links.append(f'<a href="{p["site"]}/{rev}/">Derivation build {rev}</a>')
         if tex:
             links.append(f'<a href="papers/{p["folder"]}/{tex}">LaTeX source</a>')
         else:
